@@ -16,7 +16,7 @@ venv/
 *.ckpt
 *.h5
 *.onnx
-data/raw/
+**/data/raw/
 models/
 .EasyOCR/
 
